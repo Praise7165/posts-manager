@@ -1,0 +1,354 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Why I finally learned React Query",
+      "body": "After years of writing useEffect for every fetch, I tried React Query on a small side project. The amount of loading and error code I deleted surprised me.",
+      "author": "Amara Okafor",
+      "createdAt": "2026-09-01"
+    },
+    {
+      "id": "2",
+      "title": "Query keys are just cache addresses",
+      "body": "Every query key points to a spot in the cache. Change the key and you get a fresh fetch, keep it and you get the cached data back instantly.",
+      "author": "Tunde Bello",
+      "createdAt": "2026-09-02"
+    },
+    {
+      "id": "3",
+      "title": "Stale does not mean broken",
+      "body": "Stale data is still shown while a background refetch runs. It simply means the library is no longer sure the data is up to date.",
+      "author": "Chioma Eze",
+      "createdAt": "2026-09-03"
+    },
+    {
+      "id": "4",
+      "title": "My first week with TypeScript",
+      "body": "The red squiggles felt like an enemy at first. By Friday I realised they were catching bugs I would have found in production.",
+      "author": "David Mensah",
+      "createdAt": "2026-09-04"
+    },
+    {
+      "id": "5",
+      "title": "Git branches changed how I work",
+      "body": "Working on main felt fast until I broke something the night before a demo. One branch per feature gives me a safe place to make mistakes.",
+      "author": "Ngozi Adeyemi",
+      "createdAt": "2026-09-05"
+    },
+    {
+      "id": "6",
+      "title": "Writing commit messages future you can read",
+      "body": "A message like fix stuff tells nobody anything. Starting with a label such as feat or fix makes the history easy to scan.",
+      "author": "Amara Okafor",
+      "createdAt": "2026-09-06"
+    },
+    {
+      "id": "7",
+      "title": "The day I understood closures",
+      "body": "A closure is a function that remembers the variables around it. Once that clicked, stale state inside React hooks finally made sense.",
+      "author": "Tunde Bello",
+      "createdAt": "2026-09-07"
+    },
+    {
+      "id": "8",
+      "title": "Controlled vs uncontrolled inputs",
+      "body": "A controlled input gets its value from React state, while an uncontrolled one keeps its own. Both are valid, and the trick is picking one on purpose.",
+      "author": "Chioma Eze",
+      "createdAt": "2026-09-08"
+    },
+    {
+      "id": "9",
+      "title": "Keys in lists, explained simply",
+      "body": "React uses keys to tell which list item is which between renders. Using the array index works until items get reordered or removed.",
+      "author": "David Mensah",
+      "createdAt": "2026-09-09"
+    },
+    {
+      "id": "10",
+      "title": "Why I stopped putting everything in Redux",
+      "body": "Form drafts and open dropdowns do not need a global store. Redux is for state that many components share or that must outlive them.",
+      "author": "Ngozi Adeyemi",
+      "createdAt": "2026-09-10"
+    },
+    {
+      "id": "11",
+      "title": "Reducers must stay pure",
+      "body": "A reducer takes state and an action and returns new state, with no side effects. Random ids and dates belong in the action, not in the reducer.",
+      "author": "Amara Okafor",
+      "createdAt": "2026-09-11"
+    },
+    {
+      "id": "12",
+      "title": "A gentle introduction to Immer",
+      "body": "Immer lets you write code that looks like mutation while producing immutable updates. It is the reason Redux Toolkit reducers are so short.",
+      "author": "Tunde Bello",
+      "createdAt": "2026-09-12"
+    },
+    {
+      "id": "13",
+      "title": "Loaders vs useEffect for data",
+      "body": "A route loader starts fetching before the page renders, so there is no effect and no loading flag. The trade-off is that loaders have no cache of their own.",
+      "author": "Chioma Eze",
+      "createdAt": "2026-09-13"
+    },
+    {
+      "id": "14",
+      "title": "Pagination without the flicker",
+      "body": "Showing the previous page while the next one loads keeps the list from blinking empty. It is a small detail that makes an app feel finished.",
+      "author": "David Mensah",
+      "createdAt": "2026-09-14"
+    },
+    {
+      "id": "15",
+      "title": "Debouncing a search box",
+      "body": "Firing a request on every keystroke wastes bandwidth and can return results out of order. A short delay before searching fixes both problems.",
+      "author": "Ngozi Adeyemi",
+      "createdAt": "2026-09-15"
+    },
+    {
+      "id": "16",
+      "title": "Accessible forms are not optional",
+      "body": "Every input needs a label, and every button needs to be reachable by keyboard. Try using your own form without touching the mouse.",
+      "author": "Amara Okafor",
+      "createdAt": "2026-09-16"
+    },
+    {
+      "id": "17",
+      "title": "CSS Grid finally made sense",
+      "body": "I used to fight with floats and flexbox for page layouts. Grid lets me describe rows and columns and then place things into them.",
+      "author": "Tunde Bello",
+      "createdAt": "2026-09-17"
+    },
+    {
+      "id": "18",
+      "title": "Tailwind: love, hate, love",
+      "body": "The long class lists looked ugly until I noticed I had stopped inventing names. Not switching between files also saves more time than I expected.",
+      "author": "Chioma Eze",
+      "createdAt": "2026-09-18"
+    },
+    {
+      "id": "19",
+      "title": "What a custom hook is really for",
+      "body": "A custom hook is just a function that uses other hooks so you can reuse logic. Extract one when two components need the same behaviour.",
+      "author": "David Mensah",
+      "createdAt": "2026-09-19"
+    },
+    {
+      "id": "20",
+      "title": "Context is not a state manager",
+      "body": "Context passes values down the tree without prop drilling. Pairing it with useReducer covers a lot of small apps without extra libraries.",
+      "author": "Ngozi Adeyemi",
+      "createdAt": "2026-09-20"
+    },
+    {
+      "id": "21",
+      "title": "Prop drilling is not always a problem",
+      "body": "Passing props through two layers is perfectly fine. Reach for context only when a value travels through many components that do not use it.",
+      "author": "Amara Okafor",
+      "createdAt": "2026-09-21"
+    },
+    {
+      "id": "22",
+      "title": "Debugging with the React DevTools Profiler",
+      "body": "Recording a render shows exactly which components re-rendered and why. Guessing at performance problems never worked for me.",
+      "author": "Tunde Bello",
+      "createdAt": "2026-09-22"
+    },
+    {
+      "id": "23",
+      "title": "When memo actually helps",
+      "body": "Wrapping a component in memo only helps if its props stay the same between renders. An inline function or object defeats it every time.",
+      "author": "Chioma Eze",
+      "createdAt": "2026-09-23"
+    },
+    {
+      "id": "24",
+      "title": "You might not need an effect",
+      "body": "Effects are for syncing with things outside React, such as the network or the DOM. Computing a value from existing state belongs in the render itself.",
+      "author": "David Mensah",
+      "createdAt": "2026-09-24"
+    },
+    {
+      "id": "25",
+      "title": "Cleaning up after effects",
+      "body": "An effect that adds a listener or starts a request should undo it when it re-runs. Forgetting cleanup is how stale responses overwrite fresh ones.",
+      "author": "Ngozi Adeyemi",
+      "createdAt": "2026-09-25"
+    },
+    {
+      "id": "26",
+      "title": "Deploying a Vite app to Vercel",
+      "body": "Connect the repository, set the build command, and every push to main deploys. Single page apps also need a rewrite rule so a refresh does not return a 404.",
+      "author": "Amara Okafor",
+      "createdAt": "2026-09-26"
+    },
+    {
+      "id": "27",
+      "title": "Environment variables in the browser",
+      "body": "Anything in a frontend bundle is public, secrets included. Keep real secrets on a server and only put public keys in your env file.",
+      "author": "Tunde Bello",
+      "createdAt": "2026-09-27"
+    },
+    {
+      "id": "28",
+      "title": "Learning from docs instead of videos",
+      "body": "Videos feel productive because they keep moving, but docs make you search and think. I now read first and watch only when I am stuck.",
+      "author": "Chioma Eze",
+      "createdAt": "2026-09-28"
+    },
+    {
+      "id": "29",
+      "title": "The two year tutorial trap",
+      "body": "It is possible to watch a course for years and still freeze at an empty file. Building something small after every topic broke that cycle for me.",
+      "author": "David Mensah",
+      "createdAt": "2026-09-29"
+    },
+    {
+      "id": "30",
+      "title": "Small projects beat big ones",
+      "body": "A todo list that teaches one new concept beats a huge clone full of half understood code. You can finish it and deploy it.",
+      "author": "Ngozi Adeyemi",
+      "createdAt": "2026-09-30"
+    },
+    {
+      "id": "31",
+      "title": "How I read an error message",
+      "body": "I read the first line, then the file and line number, and only then the stack. Most errors say exactly what is wrong if you slow down.",
+      "author": "Amara Okafor",
+      "createdAt": "2026-10-01"
+    },
+    {
+      "id": "32",
+      "title": "Rubber duck debugging works",
+      "body": "Explaining a bug out loud to an imaginary listener often reveals the answer halfway through. I keep a small toy on my desk for exactly this.",
+      "author": "Tunde Bello",
+      "createdAt": "2026-10-02"
+    },
+    {
+      "id": "33",
+      "title": "Understanding the event loop",
+      "body": "JavaScript runs one thing at a time and queues the rest. Promises, timers and fetch callbacks all wait their turn in that queue.",
+      "author": "Chioma Eze",
+      "createdAt": "2026-10-03"
+    },
+    {
+      "id": "34",
+      "title": "Promises and async await",
+      "body": "Async and await are a cleaner way to write promise chains. An async function always returns a promise, even when you return a plain value.",
+      "author": "David Mensah",
+      "createdAt": "2026-10-04"
+    },
+    {
+      "id": "35",
+      "title": "Handling errors from fetch",
+      "body": "Fetch only rejects on network failure, not on a 404 or a 500. You have to check the ok flag yourself and throw.",
+      "author": "Ngozi Adeyemi",
+      "createdAt": "2026-10-05"
+    },
+    {
+      "id": "36",
+      "title": "Optimistic updates explained",
+      "body": "Update the screen first, send the request second, and roll back if it fails. It makes an app feel instant but needs careful error handling.",
+      "author": "Amara Okafor",
+      "createdAt": "2026-10-06"
+    },
+    {
+      "id": "37",
+      "title": "Invalidate or update the cache",
+      "body": "After a mutation you can mark a query stale and refetch, or write the new data straight into the cache. The first is simpler and the second is faster.",
+      "author": "Tunde Bello",
+      "createdAt": "2026-10-07"
+    },
+    {
+      "id": "38",
+      "title": "REST in plain words",
+      "body": "Resources have URLs, and HTTP methods say what to do with them. GET reads, POST creates, PUT or PATCH updates, and DELETE removes.",
+      "author": "Chioma Eze",
+      "createdAt": "2026-10-08"
+    },
+    {
+      "id": "39",
+      "title": "Why I use a fake API while learning",
+      "body": "A local JSON server lets me create, edit and delete real records without building a backend. It saves my changes, so the whole loop feels real.",
+      "author": "David Mensah",
+      "createdAt": "2026-10-09"
+    },
+    {
+      "id": "40",
+      "title": "SQL basics every frontend dev should know",
+      "body": "Even if you never write a backend, understanding tables and joins helps you talk to the people who do. Select, where and order by cover a surprising amount.",
+      "author": "Ngozi Adeyemi",
+      "createdAt": "2026-10-10"
+    },
+    {
+      "id": "41",
+      "title": "Reading other people's code",
+      "body": "Open source projects taught me conventions no tutorial mentioned. Start with the tests and the readme before the source.",
+      "author": "Amara Okafor",
+      "createdAt": "2026-10-11"
+    },
+    {
+      "id": "42",
+      "title": "Writing a useful readme",
+      "body": "Explain what the project does, how to run it, and one problem you solved. A reviewer may only spend a minute, so make that minute count.",
+      "author": "Tunde Bello",
+      "createdAt": "2026-10-12"
+    },
+    {
+      "id": "43",
+      "title": "Code review habits for solo developers",
+      "body": "Open a pull request on your own branch and read the diff before merging. You will catch leftover console logs every single time.",
+      "author": "Chioma Eze",
+      "createdAt": "2026-10-13"
+    },
+    {
+      "id": "44",
+      "title": "Testing behaviour, not implementation",
+      "body": "Tests that click buttons and read the screen survive refactors. Tests that check internal state break whenever you rename something.",
+      "author": "David Mensah",
+      "createdAt": "2026-10-14"
+    },
+    {
+      "id": "45",
+      "title": "Why my component rendered twice",
+      "body": "Strict Mode intentionally runs certain code twice in development to expose bugs. It does not happen in production, so do not remove it.",
+      "author": "Ngozi Adeyemi",
+      "createdAt": "2026-10-15"
+    },
+    {
+      "id": "46",
+      "title": "Lifting state up",
+      "body": "When two siblings need the same data, move it to their closest common parent. It is simple, and it solves more problems than any library.",
+      "author": "Amara Okafor",
+      "createdAt": "2026-10-16"
+    },
+    {
+      "id": "47",
+      "title": "Splitting code with lazy loading",
+      "body": "Loading a heavy page only when someone visits it shrinks the first download. React lazy with Suspense makes this a few lines of code.",
+      "author": "Tunde Bello",
+      "createdAt": "2026-10-17"
+    },
+    {
+      "id": "48",
+      "title": "Dark mode with CSS variables",
+      "body": "Define your colours as variables and swap the values under a class or media query. Components never need to know which theme is active.",
+      "author": "Chioma Eze",
+      "createdAt": "2026-10-18"
+    },
+    {
+      "id": "49",
+      "title": "Preparing for a junior interview",
+      "body": "Be ready to explain your own projects out loud, including the mistakes. Interviewers remember honest explanations more than perfect ones.",
+      "author": "David Mensah",
+      "createdAt": "2026-10-19"
+    },
+    {
+      "id": "50",
+      "title": "Shipping beats polishing",
+      "body": "A deployed app with rough edges teaches you more than a perfect one on your laptop. Put it online, then improve it.",
+      "author": "Ngozi Adeyemi",
+      "createdAt": "2026-10-20"
+    }
+  ]
+}

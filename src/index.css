@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Noto Sans", "Inter", sans-serif;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.postsContainer {
+  max-width: 560px;
+  margin-inline: auto;
+  margin-block: 5rem;
+}
+
+.postsContainer h2 {
+  margin-bottom: 2rem;
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.controls {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+button {
+  border: 0.5px solid black;
+  background-color: burlywood;
+  padding: 0.3rem 0.5rem;
+  border-radius: 0.25rem;
+}
